@@ -50,4 +50,6 @@ shooter.SetOrthoWidth(800'f32)
 shooter.Run()
 ```
 
-There is a screen object with an Init and Update method. While the game is running the Update and Render method of the current screen will be called for each frame. The helloworld example doesn't have a Render method so the only thing happening is clearing the screen. We see the color changing because the update method is changing the clear color every frame.
+There is a screen object with an Init and Update method. While the game is running the Update and Render method of the current screen will be called for each frame. 
+
+The helloworld example doesn't have a Render method so the only thing happening is clearing the screen. We see the color changing because the update method is changing the clear color every frame.
