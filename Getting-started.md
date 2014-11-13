@@ -2,7 +2,7 @@
 
 The first thing to do is to create a game object, this will open the window for you. To create the game object you need to have a Screen object. The screen object is what is currently displayed on the screen.
 
-Take the helloworld example:
+Take the minimal example:
 
 ```nim
 import math
