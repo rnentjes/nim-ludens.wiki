@@ -54,7 +54,7 @@ There is a screen object with an Init and Update method. While the game is runni
 
 The minimal example doesn't have a Render method so the only thing happening is clearing the screen. We see the color changing because the update method is changing the clear color every frame.
 
-Take a look at the helloworld example to see how you can add images text and sound:
+Take a look at the helloworld example to see how you can add images, text and sound:
 
 ```nim
 # Hello World example
